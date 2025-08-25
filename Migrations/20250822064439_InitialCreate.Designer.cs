@@ -12,8 +12,8 @@ using WebApStudentEnrolment.Data;
 namespace WebApStudentEnrolment.Migrations
 {
     [DbContext(typeof(StudentEnrolmentContext))]
-    [Migration("20250821055508_InitialCreation")]
-    partial class InitialCreation
+    [Migration("20250822064439_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
